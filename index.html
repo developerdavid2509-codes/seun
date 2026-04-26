@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seun Wiring Enterprise | Engineering Solutions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#" class="logo">
+                <span class="logo-icon"><i class="fas fa-bolt"></i></span>
+                <span class="logo-text">Seun Wiring</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#online">Online Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <div class="circuit-pattern"></div>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-badge">Professional Engineering Services</span>
+                <h1>Powering Your <span class="highlight">Future</span> With Excellence</h1>
+                <p>Expert electrical engineering solutions for residential, commercial, and industrial needs. Combining cutting-edge technology with proven expertise.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Get Free Quote</a>
+                    <a href="#services" class="btn btn-secondary">Our Services</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number" data-count="15">0</span>
+                        <span class="stat-label">Years Experience</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-count="2500">0</span>
+                        <span class="stat-label">Projects Completed</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-count="98">0</span>
+                        <span class="stat-label">% Satisfaction</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <a href="#services" class="scroll-down">
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">What We Offer</span>
+                <h2>Our Engineering Services</h2>
+                <p>Comprehensive solutions for all your electrical and engineering needs</p>
+            </div>
+            <div class="service-filters">
+                <button class="filter-btn active" data-filter="all">All Services</button>
+                <button class="filter-btn" data-filter="physical">
+                    <i class="fas fa-tools"></i> Physical Services
+                </button>
+                <button class="filter-btn" data-filter="online">
+                    <i class="fas fa-globe"></i> Online Services
+                </button>
+            </div>
+            <div class="services-grid">
+                <!-- Physical Services -->
+                <div class="service-card" data-category="physical">
+                    <div class="service-icon">
+                        <i class="fas fa-plug"></i>
+                    </div>
+                    <span class="service-badge physical">Physical</span>
+                    <h3>Electrical Wiring</h3>
+                    <p>Complete electrical wiring solutions for residential, commercial, and industrial buildings with safety compliance.</p>
+                    <a href="#contact" class="service-link">Get Quote <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card" data-category="physical">
+                    <div class="service-icon">
+                        <i class="fas fa-fan"></i>
+                    </div>
+                    <span class="service-badge physical">Physical</span>
+                    <h3>AC Installation</h3>
+                    <p>Professional air conditioning installation and maintenance for homes and offices.</p>
+                    <a href="#contact" class="service-link">Get Quote <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card" data-category="physical">
+                    <div class="service-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <span class="service-badge physical">Physical</span>
+                    <h3>Lighting Systems</h3>
+                    <p>Design and installation of indoor, outdoor, and industrial lighting systems.</p>
+                    <a href="#contact" class="service-link">Get Quote <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card" data-category="physical">
+                    <div class="service-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <span class="service-badge physical">Physical</span>
+                    <h3>Power Generation</h3>
+                    <p>Generator installation, maintenance, and backup power solutions.</p>
+                    <a href="#contact" class="service-link">Get Quote <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card" data-category="physical">
+                    <div class="service-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <span class="service-badge physical">Physical</span>
+                    <h3>Security Systems</h3>
+                    <p>CCTV, alarm systems, access control, and security infrastructure installation.</p>
+                    <a href="#contact" class="service-link">Get Quote <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card" data-category="physical">
+                    <div class="service-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <span class="service-badge physical">Physical</span>
+                    <h3>Industrial Maintenance</h3>
+                    <p>Preventive and corrective maintenance for industrial electrical systems.</p>
+                    <a href="#contact" class="service-link">Get Quote <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <!-- Online Services -->
+                <div class="service-card" data-category="online">
+                    <div class="service-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <span class="service-badge online">Online</span>
+                    <h3>Virtual Consultation</h3>
+                    <p>Remote video consultations for project planning, troubleshooting, and expert advice.</p>
+                    <a href="#online" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card" data-category="online">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <span class="service-badge online">Online</span>
+                    <h3>Remote Monitoring</h3>
+                    <p>Real-time monitoring of your electrical systems via smart IoT solutions.</p>
+                    <a href="#online" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card" data-category="online">
+                    <div class="service-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <span class="service-badge online">Online</span>
+                    <h3>Design & Planning</h3>
+                    <p>Digital blueprints, CAD designs, and project planning services online.</p>
+                    <a href="#online" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card" data-category="online">
+                    <div class="service-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <span class="service-badge online">Online</span>
+                    <h3>Technical Training</h3>
+                    <p>Online courses and certifications in electrical engineering and wiring.</p>
+                    <a href="#online" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card" data-category="online">
+                    <div class="service-icon">
+                        <i class="fas fa-clipboard-check"></i>
+                    </div>
+                    <span class="service-badge online">Online</span>
+                    <h3>Safety Audits</h3>
+                    <p>Virtual electrical safety audits and compliance certification services.</p>
+                    <a href="#online" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card" data-category="online">
+                    <div class="service-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <span class="service-badge online">Online</span>
+                    <h3>24/7 Tech Support</h3>
+                    <p>Round-the-clock online technical support for troubleshooting and guidance.</p>
+                    <a href="#online" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <span class="section-subtitle">About Us</span>
+                    <h2>Engineering Excellence Since 2011</h2>
+                    <p>Seun Wiring Enterprise has been a trusted name in electrical engineering for over 15 years. We combine traditional craftsmanship with modern technology to deliver exceptional results.</p>
+                    <p>Our team of certified engineers and technicians is committed to safety, quality, and customer satisfaction. From simple home repairs to complex industrial installations, we handle every project with precision and care.</p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Certified Engineers</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Safety First Approach</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>On-Time Delivery</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Warranty Guaranteed</span>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-primary">Work With Us</a>
+                </div>
+                <div class="about-visual">
+                    <div class="about-image">
+                        <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=600&h=400&fit=crop" alt="Engineer at work">
+                        <div class="experience-badge">
+                            <span class="badge-number">15+</span>
+                            <span class="badge-text">Years</span>
+                        </div>
+                    </div>
+                    <div class="certifications">
+                        <div class="cert">
+                            <i class="fas fa-certificate"></i>
+                            <span>ISO 9001</span>
+                        </div>
+                        <div class="cert">
+                            <i class="fas fa-certificate"></i>
+                            <span>NEC Compliant</span>
+                        </div>
+                        <div class="cert">
+                            <i class="fas fa-certificate"></i>
+                            <span>Safety Certified</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Our Work</span>
+                <h2>Featured Projects</h2>
+                <p>Explore our portfolio of successful installations and completed projects</p>
+            </div>
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="residential">Residential</button>
+                <button class="filter-btn" data-filter="commercial">Commercial</button>
+                <button class="filter-btn" data-filter="industrial">Industrial</button>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="commercial">
+                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=400&h=300&fit=crop" alt="Office Building">
+                    <div class="portfolio-overlay">
+                        <h4>Corporate Office Complex</h4>
+                        <span>Commercial</span>
+                        <a href="#" class="view-project"><i class="fas fa-expand"></i></a>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="residential">
+                    <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=400&h=300&fit=crop" alt="Modern Home">
+                    <div class="portfolio-overlay">
+                        <h4>Smart Home Installation</h4>
+                        <span>Residential</span>
+                        <a href="#" class="view-project"><i class="fas fa-expand"></i></a>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="industrial">
+                    <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=400&h=300&fit=crop" alt="Factory">
+                    <div class="portfolio-overlay">
+                        <h4>Industrial Plant Wiring</h4>
+                        <span>Industrial</span>
+                        <a href="#" class="view-project"><i class="fas fa-expand"></i></a>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="commercial">
+                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=400&h=300&fit=crop" alt="Shopping Mall">
+                    <div class="portfolio-overlay">
+                        <h4>Shopping Mall Installation</h4>
+                        <span>Commercial</span>
+                        <a href="#" class="view-project"><i class="fas fa-expand"></i></a>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="residential">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400&h=300&fit=crop" alt="Villa">
+                    <div class="portfolio-overlay">
+                        <h4>Luxury Villa Wiring</h4>
+                        <span>Residential</span>
+                        <a href="#" class="view-project"><i class="fas fa-expand"></i></a>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="industrial">
+                    <img src="https://images.unsplash.com/photo-1565793298595-6a879b1d9492?w=400&h=300&fit=crop" alt="Power Plant">
+                    <div class="portfolio-overlay">
+                        <h4>Power Distribution System</h4>
+                        <span>Industrial</span>
+                        <a href="#" class="view-project"><i class="fas fa-expand"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Online Services Section -->
+    <section class="online-services" id="online">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Digital Solutions</span>
+                <h2>Online Engineering Services</h2>
+                <p>Access professional engineering expertise from anywhere in the world</p>
+            </div>
+            <div class="online-grid">
+                <div class="online-card">
+                    <div class="online-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>Video Consultation</h3>
+                    <p>Connect with our expert engineers via high-quality video calls for project discussions, troubleshooting, and technical advice.</p>
+                    <ul class="online-features">
+                        <li><i class="fas fa-check"></i> 30-min to 2-hour sessions</li>
+                        <li><i class="fas fa-check"></i> Screen sharing capability</li>
+                        <li><i class="fas fa-check"></i> PDF reports & recommendations</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline">Book Session</a>
+                </div>
+                <div class="online-card featured">
+                    <div class="featured-badge">Most Popular</div>
+                    <div class="online-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Smart Monitoring</h3>
+                    <p>IoT-based remote monitoring of your electrical systems. Get real-time alerts and analytics on your smartphone.</p>
+                    <ul class="online-features">
+                        <li><i class="fas fa-check"></i> 24/7 real-time monitoring</li>
+                        <li><i class="fas fa-check"></i> Mobile app integration</li>
+                        <li><i class="fas fa-check"></i> Predictive maintenance</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary">Get Started</a>
+                </div>
+                <div class="online-card">
+                    <div class="online-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Digital Design</h3>
+                    <p>Professional CAD electrical designs, schematics, and project planning delivered entirely online.</p>
+                    <ul class="online-features">
+                        <li><i class="fas fa-check"></i> 2D & 3D drawings</li>
+                        <li><i class="fas fa-check"></i> Material specifications</li>
+                        <li><i class="fas fa-check"></i> Cost estimation</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline">Request Quote</a>
+                </div>
+            </div>
+            <div class="online-stats">
+                <div class="online-stat">
+                    <i class="fas fa-users"></i>
+                    <span class="stat-number" data-count="500">0</span>
+                    <span class="stat-label">Online Clients</span>
+                </div>
+                <div class="online-stat">
+                    <i class="fas fa-globe"></i>
+                    <span class="stat-number" data-count="25">0</span>
+                    <span class="stat-label">Countries Served</span>
+                </div>
+                <div class="online-stat">
+                    <i class="fas fa-star"></i>
+                    <span class="stat-number" data-count="4.9">0</span>
+                    <span class="stat-label">Average Rating</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-us">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Why Us</span>
+                <h2>Reasons to Choose Seun Wiring</h2>
+            </div>
+            <div class="why-us-grid">
+                <div class="why-us-card">
+                    <div class="why-us-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Fast Response</h3>
+                    <p>Same-day service available for emergency calls. We respond within hours, not days.</p>
+                </div>
+                <div class="why-us-card">
+                    <div class="why-us-icon">
+                        <i class="fas fa-money-bill-wave"></i>
+                    </div>
+                    <h3>Transparent Pricing</h3>
+                    <p>No hidden costs. Detailed quotes upfront with competitive rates.</p>
+                </div>
+                <div class="why-us-card">
+                    <div class="why-us-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>Quality Guaranteed</h3>
+                    <p>All work backed by our satisfaction guarantee and warranty.</p>
+                </div>
+                <div class="why-us-card">
+                    <div class="why-us-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>Fully Equipped</h3>
+                    <p>Our vehicles are stocked with tools and parts for on-site solutions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Testimonials</span>
+                <h2>What Our Clients Say</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Seun Wiring Enterprise transformed our office with a complete rewiring. Professional, punctual, and reasonably priced. Highly recommended!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Client">
+                        <div>
+                            <h4>Mr. Adebayo</h4>
+                            <span>Business Owner</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Their online consultation saved me time and money. The engineer guided me through the repair steps perfectly. Excellent service!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Client">
+                        <div>
+                            <h4>Mrs. Okonkwo</h4>
+                            <span>Homeowner</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Industrial wiring for our factory was handled flawlessly. The team delivered on time and the quality exceeded expectations."</p>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/men/52.jpg" alt="Client">
+                        <div>
+                            <h4>Engr. Chukwu</h4>
+                            <span>Factory Manager</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <span class="section-subtitle">Get In Touch</span>
+                    <h2>Let's Discuss Your Project</h2>
+                    <p>Ready to start your electrical project? Contact us today for a free consultation and quote.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Address</h4>
+                                <p>123 Engineering Avenue, Lagos, Nigeria</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+234 800 123 4567</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>info@seunwiring.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Hours</h4>
+                                <p>Mon-Sat: 8AM - 6PM</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <h3>Send Us a Message</h3>
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" required>
+                            <label for="name">Your Name</label>
+                            <span class="error-msg" id="nameError"></span>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" required>
+                            <label for="email">Email Address</label>
+                            <span class="error-msg" id="emailError"></span>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone" required>
+                            <label for="phone">Phone Number</label>
+                            <span class="error-msg" id="phoneError"></span>
+                        </div>
+                        <div class="form-group">
+                            <select id="service" name="service" required>
+                                <option value="">Select Service</option>
+                                <option value="wiring">Electrical Wiring</option>
+                                <option value="ac">AC Installation</option>
+                                <option value="lighting">Lighting Systems</option>
+                                <option value="generator">Power Generation</option>
+                                <option value="security">Security Systems</option>
+                                <option value="maintenance">Industrial Maintenance</option>
+                                <option value="consultation">Online Consultation</option>
+                                <option value="monitoring">Remote Monitoring</option>
+                                <option value="design">Digital Design</option>
+                                <option value="training">Technical Training</option>
+                                <option value="other">Other</option>
+                            </select>
+                            <span class="error-msg" id="serviceError"></span>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                            <label for="message">Your Message</label>
+                            <span class="error-msg" id="messageError"></span>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                        <div class="form-status" id="formStatus"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Need Electrical Services?</h2>
+                <p>Whether it's a simple repair or a complex industrial project, we've got you covered.</p>
+                <a href="#contact" class="btn btn-primary">Get Free Quote</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="#" class="logo">
+                        <span class="logo-icon"><i class="fas fa-bolt"></i></span>
+                        <span class="logo-text">Seun Wiring</span>
+                    </a>
+                    <p>Your trusted partner for professional electrical engineering services. Combining expertise with innovation since 2011.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Electrical Wiring</a></li>
+                        <li><a href="#services">AC Installation</a></li>
+                        <li><a href="#services">Lighting Systems</a></li>
+                        <li><a href="#services">Generator Setup</a></li>
+                        <li><a href="#services">Security Systems</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Online Services</h4>
+                    <ul>
+                        <li><a href="#online">Virtual Consultation</a></li>
+                        <li><a href="#online">Remote Monitoring</a></li>
+                        <li><a href="#online">Digital Design</a></li>
+                        <li><a href="#online">Technical Training</a></li>
+                        <li><a href="#online">Safety Audits</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Engineering Ave, Lagos</li>
+                        <li><i class="fas fa-phone"></i> +234 800 123 4567</li>
+                        <li><i class="fas fa-envelope"></i> info@seunwiring.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Seun Wiring Enterprise. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
